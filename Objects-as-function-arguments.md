@@ -16,3 +16,5 @@ This is it:
 ![Compilation](https://github.com/Svancara/C2TradeStationApi/raw/master/images/c2api_SendSignal_usage_for_params_problem_demo.png)
 
 So it looks like we need to store all objects properties to local variables at first and use those local variables as arguments for a function call.
+
+It is a little more verbose usage than one would expected, but this way we can have a common EasyLanguage functions for Collective2 API implementation.
