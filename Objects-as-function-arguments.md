@@ -7,7 +7,7 @@ Let's have a function `c2api_SendSignal` with this declaration:
 ![Function definition](https://github.com/Svancara/C2TradeStationApi/raw/master/images/c2api_SendSignal_Definition_for_params_problem_demo.png)
 
 
-When we try to use this function using Order object properties as arguments, we get a compilation error
+When we try to use this function using Order object's properties as arguments, we get a compilation error
 
 **`method arguments cannot be used as inputs due to their life time`**
 
