@@ -17,4 +17,4 @@ This is it:
 
 So it looks like we need to store all objects properties to local variables at first and use those local variables as arguments for a function call.
 
-It is a little more verbose usage than one would expected, but this way we can have a common EasyLanguage functions for Collective2 API implementation.
+It is a little more verbose usage than one would expect, but this way we can have a common EasyLanguage functions for Collective2 API implementation.
